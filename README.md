@@ -165,3 +165,7 @@ GitHub Repository:
 
 **https://github.com/pentest200/linux-lab-assignment-BITS.git**
 
+## Author
+
+**Ujjwal Shreshtha**
+**2025eb01494**
