@@ -6,7 +6,8 @@ This repository contains the solutions, reports, screenshots, and practical work
 
 ## Student Details
 
-- **Name:** Ujjwal Shreshtha 
+- **Name:** Raghav Sharma 
+- **Roll No:** 2025eb01727
 - **Course:** Linux Lab
 - **Operating System:** Ubuntu Linux
 - **Version Control:** Git & GitHub
@@ -163,10 +164,10 @@ Through this assignment, I gained practical experience with:
 
 GitHub Repository:
 
-**https://github.com/pentest200/linux-lab-assignment-BITS.git**
+**https://github.com/raghav-shell/Linux-Lab-Assignment.git**
 
 ## Author
 
-**Ujjwal Shreshtha**
+**Raghav Sharma**
 
-**2025eb01494**
+**2025eb01727**

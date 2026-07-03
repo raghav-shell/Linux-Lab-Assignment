@@ -6,7 +6,7 @@ Command:
 whoami
 
 Output:
-ujjwal-shreshtha
+raghav-sharma
 
 Observation:
 The whoami command displays the username of the currently logged-in user. It confirms the account currently being used.
@@ -17,7 +17,7 @@ Command:
 groups
 
 Output:
-ujjwal-shreshtha adm cdrom sudo dip plugdev users lpadmin docker
+raghav-sharma adm cdrom sudo dip plugdev users lpadmin docker
 
 Observation:
 The groups command lists all groups associated with the current user. These groups determine the permissions and access rights available.
@@ -39,7 +39,7 @@ Command:
 pwd
 
 Output:
-/home/ujjwal-shreshtha/Linux-Lab/Question1
+/home/raghav-sharma/Linux-Lab/Question1
 
 Observation:
 The pwd command displays the absolute path of the current working directory.
@@ -51,9 +51,9 @@ ls -la
 
 Output:
 total 8
-drwxrwxr-x 2 ujjwal-shreshtha ujjwal-shreshtha 4096 Jun 28 18:20 ./
-drwxrwxr-x 7 ujjwal-shreshtha ujjwal-shreshtha 4096 Jun 28 18:20 ../
--rw-rw-r-- 1 ujjwal-shreshtha ujjwal-shreshtha 0 Jun 28 18:20 Environment_Report.txt
+drwxrwxr-x 2 raghav-sharma raghav-sharma 4096 Jun 28 18:20 ./
+drwxrwxr-x 7 raghav-sharma raghav-sharma 4096 Jun 28 18:20 ../
+-rw-rw-r-- 1 raghav-sharma raghav-sharma 0 Jun 28 18:20 Environment_Report.txt
 
 Observation:
 The ls -la command lists all files, including hidden files, and displays permissions, ownership, and file details.
